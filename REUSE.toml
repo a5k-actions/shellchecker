@@ -2,7 +2,8 @@ version = 1
 
 [[annotations]]
 path = [
-  ".github/workflows/actions.lock"
+  ".github/workflows/actions.lock",
+  "allowed_signers"
 ]
 SPDX-FileCopyrightText = "NONE"
 SPDX-License-Identifier = "CC0-1.0"
