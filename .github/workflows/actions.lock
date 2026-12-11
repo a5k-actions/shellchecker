@@ -7,16 +7,16 @@ workflows:
         - 'actions/checkout@v7.0.1'
         - 'fsfe/reuse-action@v6.0.0'
     '.github/workflows/update-tags.yml':
-        - 'actions/publish-action@b699377fdcd34f4b0d7395b96aa29c828f409080'
+        - 'actions/publish-action@main'
 dependencies:
     'actions/checkout@v7.0.1':
         ref: 'v7.0.1'
         commit: 'sha1-3d3c42e5aac5ba805825da76410c181273ba90b1'
         owner_id: 44036562
         repo_id: 197814629
-    'actions/publish-action@b699377fdcd34f4b0d7395b96aa29c828f409080':
+    'actions/publish-action@main':
         ref: 'main'
-        commit: 'sha1-b699377fdcd34f4b0d7395b96aa29c828f409080'
+        commit: 'sha1-6622a7ac9cf0399be76e1d6a8976994bffb2c6da'
         owner_id: 44036562
         repo_id: 368980572
     'fsfe/reuse-action@v6.0.0':
