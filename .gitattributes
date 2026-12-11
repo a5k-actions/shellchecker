@@ -3,12 +3,24 @@
 
 * text=auto
 
-*.gitattributes text eol=lf
-*.gitignore     text eol=lf
-*.gitmodules    text eol=lf
+.gitattributes  text eol=lf
+.gitignore      text eol=lf
+.gitmodules     text eol=lf
 
+docs/CODEOWNERS text eol=lf
+*.cff           text eol=lf
+*.lock          text eol=lf
+*.yaml          text eol=lf
 *.yml           text eol=lf
+.mailmap        text eol=lf
+.tgitconfig     text eol=lf
+allowed_signers text eol=lf
+
+# Reuse
+*.toml          text eol=lf
+*.license       text eol=lf
 *.spdx          text eol=lf
+
 *.xml           text eol=lf
 *.json          text eol=lf
 *.simplecov     text eol=lf
