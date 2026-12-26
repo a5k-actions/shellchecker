@@ -16,7 +16,7 @@ dependencies:
         repo_id: 197814629
     'actions/publish-action@main':
         ref: 'main'
-        commit: 'sha1-6622a7ac9cf0399be76e1d6a8976994bffb2c6da'
+        commit: 'sha1-964fc1eb8b081decf6e22f9e278131b63dca4cda'
         owner_id: 44036562
         repo_id: 368980572
     'fsfe/reuse-action@v6.0.0':
